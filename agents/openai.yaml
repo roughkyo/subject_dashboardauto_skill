@@ -1,0 +1,7 @@
+interface:
+  display_name: "교과서 기반 꼬리물기·토의 설문 대시보드"
+  short_description: "교과서 PDF 선행 분석 → 분기형 꼬리물기 질문·토의 문제 구글폼 및 실시간 대시보드 구축"
+  default_prompt: "$subject_dashboardauto_skill 스킬을 사용해 교과서 PDF 지정 페이지를 먼저 분석하고 분기형 꼬리물기 질문과 토의 문제가 포함된 구글 설문·시트·실시간 대시보드를 구축해줘."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,163 @@
+{
+  "courseName": "인공지능 기초",
+  "surveyTitle": "[146-148] 2 합성곱 신경망의 이해 이해·꼬리물기·토의 설문",
+  "textbookName": "고_인공지능 기초(김현철)_교과서.pdf",
+  "pageRange": "p.146-148",
+  "lessonTopic": "2. 합성곱 신경망(CNN)의 이해와 전이 학습",
+  "discussionTopic": "ImageNet 사전 훈련 모델의 전이 학습을 의료 진단(양성/악성 판별)에 도입할 때, 인간 의사의 판단보다 높은 인식 정확도(ILSVRC 오류율 5% 미만)를 근거로 자동 진단을 확대해야 하는가?",
+  "topTerms": [
+    "이미지",
+    "합성곱신경망",
+    "특징",
+    "합성곱층",
+    "추출",
+    "풀링층",
+    "완전연결계층",
+    "모델",
+    "합성곱연산",
+    "layer"
+  ],
+  "extractedPrompts": [
+    "탐색 분석 활동10 합성곱 연산으로 이미지 특징을 추출하는 과정 이해하기 1 Image kernels 사이트에 접속한다.",
+    "탐색 분석 활동11 합성곱 신경망(CNN) 동작 과정 이해하기 1 CNN EXPLAINER 사이트에 접속한다.",
+    "https://poloclub.github.io/cnn-explainer/ 2 사이트에 있는 이미지를 선택해 합성곱 신경망으로 이미지 특징을 추출하고 분류 모델을 만드는 과정을 살펴보자.",
+    "더 알아보기 사전 훈련된 합성곱 신경망과 전이 학습 1 사전 훈련된 합성곱 신경망 사전 훈련된 합성곱 신경망은 대규모 이미지 분류 문제를 위해 대량의 데이터셋으로 미리 훈련 · 저장된 모델로, 훈련에 사용한 원본 데이터셋이 충분히 크다면 일반적인 모델로도 사용할 수 있다.",
+    "사전 훈련된 합성곱 신경망 모델 구조를 확인해 보자."
+  ],
+  "referenceUrls": [
+    "https://setosa.io/ev/image-kernels/",
+    "https://poloclub.github.io/cnn-explainer/",
+    "https://tensorspace.org/html/playground/index.html"
+  ],
+  "useGradeClass": true,
+  "grades": [
+    "1학년",
+    "2학년",
+    "3학년"
+  ],
+  "classes": [
+    "1반",
+    "2반",
+    "3반"
+  ],
+  "sections": [
+    {
+      "id": "core",
+      "title": "1단계: 핵심 개념 확인 (분기 질문)",
+      "description": "교과서 p.146-148(2 합성곱 신경망의 이해) 내용을 읽고 자신의 이해 수준과 관점을 선택하세요.",
+      "kind": "core",
+      "questions": [
+        {
+          "title": "닉네임 (자유롭고 재치 있는 별명)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "title": "1️⃣ [핵심 개념] 교과서 p.146~148의 '합성곱 층·풀링 층·완전 연결 계층'과 '전이 학습' 원리를 친구에게 설명할 수 있나요?",
+          "type": "multipleChoice",
+          "required": true,
+          "choices": [
+            {
+              "label": "A. 개념과 원리를 사례를 들어 명확히 설명할 수 있다",
+              "goToSection": "followup_a"
+            },
+            {
+              "label": "B. 개념은 알겠으나 실생활 사례나 작동 원리가 헷갈린다",
+              "goToSection": "followup_b"
+            },
+            {
+              "label": "C. 용어 자체가 낯설고 기초 개념부터 다시 확인이 필요하다",
+              "goToSection": "followup_c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "followup_a",
+      "title": "2단계-A: 심화 꼬리물기 (원리 설명·비판적 확장)",
+      "description": "개념을 잘 이해한 학생을 위한 꼬리물기 심화 질문입니다.",
+      "kind": "followup",
+      "goToAfter": "discussion",
+      "questions": [
+        {
+          "title": "2️⃣ [꼬리물기 A-1] 합성곱 층(커널 연산)과 풀링 층(최대 풀링)이 완전 연결 계층 이전에 각각 어떤 역할을 하는지 고양이 이미지 예시로 설명해 보세요.",
+          "type": "paragraph",
+          "required": true
+        },
+        {
+          "title": "3️⃣ [꼬리물기 A-2] ImageNet으로 사전 훈련된 CNN을 의료 데이터셋(p.148)에 전이 학습할 때, 기대 효과와 반대로 오분류가 발생할 수 있는 한계 상황은 무엇일까요?",
+          "type": "paragraph",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "followup_b",
+      "title": "2단계-B: 연결 꼬리물기 (개념-사례 다리 놓기)",
+      "description": "헷갈리는 지점을 스스로 점검하는 꼬리물기 질문입니다.",
+      "kind": "followup",
+      "goToAfter": "discussion",
+      "questions": [
+        {
+          "title": "2️⃣ [꼬리물기 B-1] p.146~148(합성곱 연산, 최대 풀링, 완전 연결 계층, 전이 학습) 중 가장 헷갈린 개념은 무엇인가요?",
+          "type": "text",
+          "required": true
+        },
+        {
+          "title": "3️⃣ [꼬리물기 B-2] Image kernels(setosa.io)나 CNN EXPLAINER에서 직접 확인했을 때 어떤 부분이 기존 인공신경망과 다르게 느껴졌나요?",
+          "type": "paragraph",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "followup_c",
+      "title": "2단계-C: 기초 진단 꼬리물기 (어휘·출발점 확인)",
+      "description": "기초 개념을 다지기 위한 맞춤형 꼬리물기 질문입니다.",
+      "kind": "followup",
+      "goToAfter": "discussion",
+      "questions": [
+        {
+          "title": "2️⃣ [꼬리물기 C-1] p.146-148에서 가장 생소했던 핵심 단어 1~2개를 고르고, 어떤 뜻일지 추측해 보세요.",
+          "type": "text",
+          "required": true
+        },
+        {
+          "title": "3️⃣ [꼬리물기 C-2] 선생님이 수업에서 꼭 예시로 다시 설명해 주었으면 하는 부분은 무엇인가요?",
+          "type": "paragraph",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "title": "3단계: 교과서 연계 토의 문제",
+      "description": "토의 논제: ImageNet 사전 훈련 모델의 전이 학습을 의료 진단(양성/악성 판별)에 도입할 때, 인간보다 높은 인식 정확도(ILSVRC 오류율 5% 미만)를 근거로 자동 진단을 확대해야 하는가?",
+      "kind": "discussion",
+      "goToAfter": "SUBMIT",
+      "questions": [
+        {
+          "title": "4️⃣ [토의 입장] 오늘의 교과서 토의 주제에 대한 나의 입장은 무엇인가요?",
+          "type": "multipleChoice",
+          "required": true,
+          "choices": [
+            "찬성(적극 도입·활용 우선)",
+            "조건부 찬성(안전장치·보완 전제)",
+            "신중·규제 우선(한계·위험 관리 우선)"
+          ]
+        },
+        {
+          "title": "5️⃣ [토의 주장] 나의 입장을 뒷받침하는 근거를 교과서 p.146-148의 개념을 인용해 적어보세요.",
+          "type": "paragraph",
+          "required": true
+        },
+        {
+          "title": "6️⃣ [토의 확장] 반대 입장의 친구에게 던지고 싶은 핵심 질문이나 절충안 1가지를 제안해 보세요.",
+          "type": "paragraph",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

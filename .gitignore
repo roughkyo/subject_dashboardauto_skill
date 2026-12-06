@@ -1,0 +1,22 @@
+# 개인정보 및 민감 정보 차단
+**/*명단*
+**/*명렬*
+**/*roster*
+**/*student*
+**/*learner*
+*.xlsx
+*.xls
+.env
+.env.*
+credentials.json
+token.json
+.clasprc.json
+
+# 산출물 및 캐시
+node_modules/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
